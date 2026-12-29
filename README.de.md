@@ -28,6 +28,20 @@ Ein Ball am Seil, der über deinem Linux-Desktop hängt. Zieh ihn, schwing ihn, 
 
 <a href="https://github.com/deviablo/menuropeball/blob/main/README.de.md"><img src="https://raw.githubusercontent.com/deviablo/menuropeball/main/data/screenshots/toys.png" width="560" alt="Die neun Gegenstände an ihren Seilen"></a>
 
+## Über mich
+
+Ich komme aus der digitalen Produktentwicklung und programmiere vor allem mit PHP und React. Beruflich arbeite ich auch mit Windows und macOS, privat bin ich mit Linux unterwegs: im Alltag mit Pop!_OS, aber auch Fedora und Ubuntu mag ich sehr.
+
+**Warum ich das mache?** Aus Spaß an der Freude. Viele Linux-Apps waren mir zu technisch oder konnten mehr, als ich brauche. Und manche, die ich gern im Alltag genutzt hätte, gab es gar nicht. An eigene Linux-Apps habe ich mich lange nicht getraut. Mit KI als Werkzeug setze ich sie jetzt um.
+
+**Was mir wichtig ist:**
+
+- **Leicht verständlich:** lieber wenige Funktionen, die man sofort findet
+- **Schön anzusehen:** auch wenn Design natürlich Geschmackssache ist
+- **Datensparsam und lokal:** wo immer es geht
+
+Ich baue meine Apps in erster Linie für mich selbst. Vielleicht suchst du ja genau so eine, dann bedien dich gern.
+
 ---
 
 Fehlerberichte, Übersetzungen und Pull Requests sind bei jedem Projekt willkommen.
